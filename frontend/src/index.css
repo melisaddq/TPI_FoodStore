@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #2f5d43;
+  --color-brand-hover: #244a35;
+  --color-brand-light: #e3ede6;
+  --color-acento: #e9c46a;
+  --color-crema: #f6f4ef;
+  --font-sans: "Nunito", sans-serif;
+}
