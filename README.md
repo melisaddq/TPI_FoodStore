@@ -8,8 +8,8 @@
 
 Aplicación web para una casa de pastas: los clientes se registran, recorren el catálogo, arman un carrito y confirman pedidos indicando la dirección de entrega y la forma de pago. El administrador gestiona categorías, productos, stock, pedidos y usuarios desde un panel.
 
-- **Repositorio:** COMPLETAR_URL_DE_GITHUB
-- **Video de demostración:** COMPLETAR_LINK_DEL_VIDEO
+- **Repositorio:** `https://github.com/melisaddq/TPI_FoodStore.git`
+- **Video de demostración:** `https://youtu.be/-py0YQjzYuA`
 
 ## Tecnologías
 
